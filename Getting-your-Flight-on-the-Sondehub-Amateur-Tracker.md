@@ -35,6 +35,17 @@ There appears to be a few different ways of obtaining telemetry from WSPR payloa
 
 We invite developers of WSPR payloads to upload data directly into the SondeHub-Amateur database, bypassing the APRS-IS step!
 
+### RTTY (using UKHAS-format Telemetry)
+Currently SondeHub-Amateur does not support parsing of arbitrary [UKHAS-format](https://ukhas.org.uk/communication:protocol) telemetry. This may be added in the future.
+
+Limited support for receiving some RTTY telemetry is possible through [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)), which can demodulate RTTY and extract the most common telemetry fields, as long as the sentence is in the format:
+```
+$$CALLSIGN,frame_counter,HH:MM:SS,latitude,longitude,altitude,other,fields,here*CRC16\n
+```
+All fields after altitude will be ignored.
+
+### LoRaWAN (via TTN v3, Helium, etc)
+Support for telemetry received via LoRaWAN networks may be supported via [ttnhabbridge](https://github.com/bertrik/ttnhabbridge) in the future.
 
 ## Flight Predictions
 While a payload is in flight, SondeHub-Amateur will run a flight path prediction using the [Tawhiri prediction engine](https://github.com/projecthorus/tawhiri) at approximately 60-second intervals. To run a prediction, Tawhiri needs the following information:
