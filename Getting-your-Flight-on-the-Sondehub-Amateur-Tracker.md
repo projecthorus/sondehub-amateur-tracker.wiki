@@ -1,7 +1,39 @@
 **The SondeHub-Amateur tracker is still under early development, so this documentation is still a work-in-progress!**
 
+So, you're planning to launch a high-altitude balloon, and want it to show up on amateur.sondehub.org? This page provides information on how commonly used telemetry/modulation systems can be submitted to the SondeHub-Amateur database for display on the map, and how you can provide details on your flight to improve the accuracy of the automatically generate flight-path predictions.
+
+### A note on Callsigns
+Telemetry within the SondeHub-Amateur database is distinguished by 'callsign' - a payload identifier that must be unique for each payload flown, including payloads with different modulation types. For example, if you perform a launch with an APRS payload and a Horus Binary payload, they **must use different callsigns** (e.g. 'VK5ARG-4FSK' for Horus Binary and 'VK5ARG-11' for APRS), otherwise undefined behaviour may result!
 
 ## Accepted Telemetry / Modulations
+SondeHub-Amateur's database is modulation-agnostic - if the received telemetry can be submitted in the [correct format](https://github.com/projecthorus/sondehub-infra/wiki/%5BDRAFT%5D-Amateur-Balloon-Telemetry-Format), then it will appear on the map. It is important that telemetry uploaded from multiple receivers be consistent.
+
+Some examples of commonly used modulations, and how they can be received and submitted to SondeHub-Amateur are provided below:
+
+### Horus Binary v1/v2
+'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. Most Horus Binary trackers are re-purposed Vaisala RS41 radiosondes, running [RS41HUP](https://github.com/darksidelemm/RS41HUP) or [RS41ng](https://github.com/mikaelnousiainen/RS41ng) (for the 'v2' mode) firmware. There are also implementations available for custom payloads, with information available [here](https://github.com/projecthorus/horusdemodlib/wiki#how-do-i-transmit-it).
+
+Payloads transmitting Horus Binary v1/v2 telemetry and received using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) or [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) will appear on the map automatically, if SondeHub-Amateur uploading is enabled.
+
+### Amateur Packet Reporting System (APRS)
+APRS is commonly used by flights in the United States and some other areas, making use of the coverage of the existing APRS network. Telemetry is received by the network via 'iGates', where it is uploaded into the APRS Internet Service (APRS-IS) network.
+
+Payloads transmitting APRS will be automatically imported into the SondeHub-Amateur database from the [APRS-IS](http://www.aprs-is.net/) network, provided they meet the following conditions:
+* The packet is sent as a Position Report.
+* The 'Balloon' symbol is used (Primary Symbol table, 'O').
+* The text 'Sonde' or 'sonde' does *not* appear within the telemetry. (This helps filter out radiosonde telemetry)
+* The text 'SONDE' does *not* appear within the APRS path.
+
+By default, APRS telemetry will only show up on the tracker map if it has exceeded 1.5km altitude at some point during the currently selected time window. This restriction is in place to avoid map clutter from payloads under test and other non-high-altitude-balloon traffic. This filter can be disabled from the settings tab on the tracker ("Show Low-Altitude APRS").
+
+Currently there is no support for extracting telemetry from comment fields or telemetry-format messages. If you would like this functionality added, please consider contributing to the [APRS gateway codebase](https://github.com/projecthorus/sondehub-aprs-gateway).
+
+### WSPR
+Many long-duration 'floater' flights make use of the Weak Signal Propagation Reporting (WSPR) modulation, and the related ['WSPRnet'](https://www.wsprnet.org/) - a community of WSPR receiving stations around the globe. WSPR signals are generally found on the 20m and 30m amateur radio bands, and use a very low symbol rate, and very low transmit power. 
+
+There appears to be a few different ways of obtaining telemetry from WSPR payloads, by inserting telemetry into fields in the WSPR packet normally used for things like callsign, transmit power, and position. Operators of WSPR flights usually run software to extract data from the WSPRnet database, re-format it, and upload it into APRS-IS, where it will be imported automatically into SondeHub-Amateur (see above).
+
+We invite developers of WSPR payloads to upload data directly into the SondeHub-Amateur database, bypassing the APRS-IS step!
 
 
 ## Flight Predictions
@@ -27,3 +59,21 @@ The prediction settings can be customised on a per-callsign basis by providing t
 * **What is the expected descent rate?** (as measured at sea-level)
 
 This information can be submitted on the SondeHub-Amateur Tracker site, under the 'Flight Information' tab.
+
+## Chase Car Positions
+If you're out chasing your flight, you may want to display your position on the map, so that spectators can see where you are, and how the chase is going!
+Currently there are two ways to display your chase-car position on the tracker:
+
+### SondeHub-Amateur Tracker Webpage
+The tracker webpage includes a chase-car feature! If your browser can supply location information (e.g. if you load the tracker on a mobile phone), then that location will appear on the top-left of the tracker, just to the right of the search box. To upload this location as a chase-car position, click the car icon at the top-right of the tracker, enter a callsign, and click 'Enable'. It's that easy! 
+
+### ChaseMapper
+The Project Horus [ChaseMapper software](https://github.com/projecthorus/chasemapper) supports uploading chase car positions to SondeHub-Amateur, by setting the `online_tracker` setting in the [configuration file](https://github.com/projecthorus/chasemapper/blob/master/horusmapper.cfg.example#L49) to `sondehubamateur`.
+
+## Linking to the Tracker
+As you pan around the map on https://amateur.sondehub.org/ you may notice that the URL changes, showing the current map centre position, zoom level, and map layer used. For example, a URL zoomed in over the Adelaide, South Australia area is:
+`https://amateur.sondehub.org/#!mt=Mapnik&mz=8&qm=1d&mc=-34.76042,139.92436`
+You can copy and distribute this URL to direct people to where on the map your flight is!
+
+You can also filter by callsign (currently only one callsign at a time), by entering the callsign into the search box at the top-left of the tracker. This will filter to just that one callsign, though will still also show any chase cars that might be chasing the balloon. The URL will update with the filter information, e.g.: `&q=HORUS-V2`
+
