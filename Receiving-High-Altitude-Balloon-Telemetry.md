@@ -3,9 +3,11 @@
 SondeHub-Amateur can display telemetry from a variety of different high-altitude balloon payloads. In most cases, you can determine what kind of telemetry the payload in question is using by looking at the 'Modulation' field, shown in the payload detail area. Information on how to receive some of the more common modulation types is provided below.
 
 ## Horus Binary (v1/v2)
-'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. In most cases, Horus Binary payloads transmit on the 70cm amateur radio band, or the 434 MHz ISM band. The signal can be received using either a Single-Sideband (SSB) capable receiver, or a Software-Defined Radio (RTLSDR, Airspy, etc...). As the telemetry is very robust, only a fairly modest antenna setup is required, and the telemetry can often be received using as little as a 1/4-wave antenna.
+'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. In most cases, Horus Binary payloads transmit on the 70cm amateur radio band, or the 434 MHz ISM band. 
 
-The telemetry can be demodulated using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) on Windows, OSX and Linux, or the command-line [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) decoder. 
+The signal can be received using either a Single-Sideband (SSB) capable receiver, or a Software-Defined Radio (RTLSDR, Airspy, etc...). As the telemetry is very robust, only a fairly modest antenna setup is required, and the telemetry can often be received using as little as a 1/4-wave antenna.
+
+The telemetry can be demodulated using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) on Windows, OSX and Linux, or using the command-line [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) decoder on Linux systems (e.g. Raspberry Pi). 
 
 
 ## RTTY / LoRa (UKHAS Strings)
