@@ -3,20 +3,30 @@
 SondeHub-Amateur can display telemetry from a variety of different high-altitude balloon payloads. In most cases, you can determine what kind of telemetry the payload in question is using by looking at the 'Modulation' field, shown in the payload detail area. Information on how to receive some of the more common modulation types is provided below.
 
 ## Horus Binary (v1/v2)
-TODO - Horus-GUI / horusdemodlib
+'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. In most cases, Horus Binary payloads transmit on the 70cm amateur radio band, or the 434 MHz ISM band. The signal can be received using either a Single-Sideband (SSB) capable receiver, or a Software-Defined Radio (RTLSDR, Airspy, etc...). As the telemetry is very robust, only a fairly modest antenna setup is required, and the telemetry can often be received using as little as a 1/4-wave antenna.
+
+The telemetry can be demodulated using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) on Windows, OSX and Linux, or the command-line [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) decoder. 
+
 
 ## RTTY / LoRa (UKHAS Strings)
+Like Horus Binary payloads, RTTY payloads are usually found in the 70cm band, or 434 MHz ISM band, and require a SSB receiver.
 Currently support for RTTY telemetry in SondeHub-Amateur is extremely limited, as there is currently no UKHAS-compliant string parser in the telemetry processing pipeline.
 
-Limited support for receiving and uploading RTTY is available through the use of Horus-GUI, which will decode some RTTY transmissions. 
+Limited support for receiving and uploading RTTY is available through the use of [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)), which will decode some RTTY transmissions. 
 
-## APRS
-APRS telemetry is received by APRS 
+## Amateur Packet Reporting Service (APRS)
+The modulation type of 'APRS' on amateur.sondehub.org indicates that the telemetry was imported from the APRS Internet Service system. This means that the payload itself may be:
+* Transmitting APRS-format telemetry via radio, on the relevant [local APRS frequency](http://www.aprs.org/maps/APRSVHFworldmapXx.jpg) (usually on the 2m band), received by 'digipeaters' and 'iGates', and uploaded into APRS-IS.
+* Transmitting some other modulation (e.g. WSPR, JT9, others) which has been received and uploaded into the APRS-IS network by the payload owner.
+
+Unfortunately it can be difficult to tell these apart, but as a general rule flights which are 'floaters' are usually transmitting WSPR, and 'regular' flights (flights that ascend to ~30km before bursting and landing) use 2m APRS.
+
+You can assist with receiving regular 2m APRS launches by setting up an APRS iGate. This can be done using as little as a [RTLSDR and a Raspberry Pi](https://github.com/w2bro/aprs-pigate).
 
 
 ## WSPR
-TODO
+Currently WSPR flights are ingested into the SondeHub-Amateur database via APRS-IS.
 
 
 ## LoRaWAN (TTN v3 / Helium)
-TODO - TTNHABBridge
+Telemetry from flights using LoRaWAN can only be extracted from the various LoRaWAN networks (e.g. TheThingsNetwork) by the payload owner, using software like [ttnhabbridge](https://github.com/bertrik/ttnhabbridge).
