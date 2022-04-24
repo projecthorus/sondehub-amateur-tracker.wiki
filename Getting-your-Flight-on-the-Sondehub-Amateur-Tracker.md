@@ -18,15 +18,11 @@ Payloads transmitting Horus Binary v1/v2 telemetry and received using [Horus-GUI
 ### Amateur Packet Reporting System (APRS)
 APRS is commonly used by flights in the United States and some other areas, making use of the coverage of the existing APRS network. Telemetry is received by the network via 'iGates', where it is uploaded into the APRS Internet Service (APRS-IS) network.
 
-Payloads transmitting APRS will be automatically imported into the SondeHub-Amateur database from the [APRS-IS](http://www.aprs-is.net/) network, provided they meet the following conditions:
-* The packet is sent as a Position Report.
-* The 'Balloon' symbol is used (Primary Symbol table, 'O').
-* The text 'Sonde' or 'sonde' does *not* appear within the telemetry. (This helps filter out radiosonde telemetry)
-* The text 'SONDE' does *not* appear within the APRS path.
+Payloads transmitting APRS will be automatically imported into the SondeHub-Amateur database from the [APRS-IS](http://www.aprs-is.net/) network. Payloads must be sending compressed or uncompressed position reports using the Balloon symbol (Primary Symbol Table, 'O'). Some [additional filters](https://github.com/projecthorus/sondehub-infra/wiki/Amateur-APRS#filters) are also used to avoid radiosonde traffic being imported. 
 
 By default, APRS telemetry will only show up on the tracker map if it has exceeded 1.5km altitude at some point during the currently selected time window. This restriction is in place to avoid map clutter from payloads under test and other non-high-altitude-balloon traffic. This filter can be disabled from the settings tab on the tracker ("Show Low-Altitude APRS").
 
-Currently there is no support for extracting telemetry from comment fields or telemetry-format messages. If you would like this functionality added, please consider contributing to the [APRS gateway codebase](https://github.com/projecthorus/sondehub-aprs-gateway).
+Currently there is no support for extracting telemetry from comment fields or telemetry-format messages. Mic-E formatted messages are also not supported. If you would like this functionality added, please consider contributing to the [APRS gateway codebase](https://github.com/projecthorus/sondehub-aprs-gateway).
 
 ### WSPR
 Many long-duration 'floater' flights make use of the Weak Signal Propagation Reporting (WSPR) modulation, and the related ['WSPRnet'](https://www.wsprnet.org/) - a community of WSPR receiving stations around the globe. WSPR signals are generally found on the 20m and 30m amateur radio bands, and use a very low symbol rate, and very low transmit power. 
