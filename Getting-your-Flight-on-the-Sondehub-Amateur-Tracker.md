@@ -58,14 +58,13 @@ This covers a typical short (a few hours) flight.
 For flights that are expected to float, then if the payload is determined to be in float (greater than 2km altitude, and with an ascent or descent rate less than 0.5 m/s), then a float prediction will be run. This assumes a constant altitude, and predicts the path of the payload over the next 24 hours.
 
 ### Per-Callsign Prediction Parameters
-**Per-callsign prediction parameters are coming soon!**
 
 The prediction settings can be customised on a per-callsign basis by providing the following data:
 * **Is the flight expected to float?**
 * **What is the expected burst/float altitude?**
 * **What is the expected descent rate?** (as measured at sea-level)
 
-This information can be submitted on the SondeHub-Amateur Tracker site, under the 'Flight Information' tab.
+This information can be submitted on the SondeHub-Amateur Tracker site, under the 'Flight Information' tab (balloon icon).
 
 ## Chase Car Positions
 If you're out chasing your flight, you may want to display your position on the map, so that spectators can see where you are, and how the chase is going!
