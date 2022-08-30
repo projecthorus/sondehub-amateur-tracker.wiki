@@ -11,7 +11,7 @@ SondeHub-Amateur's database is modulation-agnostic - if the received telemetry c
 Some examples of commonly used modulations, and how they can be received and submitted to SondeHub-Amateur are provided below:
 
 ### Horus Binary v1/v2
-'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. Most Horus Binary trackers are re-purposed Vaisala RS41 radiosondes, running [RS41HUP](https://github.com/darksidelemm/RS41HUP) or [RS41ng](https://github.com/mikaelnousiainen/RS41ng) (for the 'v2' mode) firmware. There are also implementations available for custom payloads, with information available [here](https://github.com/projecthorus/horusdemodlib/wiki#how-do-i-transmit-it).
+'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. Most Horus Binary trackers are re-purposed Vaisala RS41 radiosondes, running [RS41ng](https://github.com/mikaelnousiainen/RS41ng) firmware. There are also implementations available for custom payloads, with information available [here](https://github.com/projecthorus/horusdemodlib/wiki#how-do-i-transmit-it).
 
 Payloads transmitting Horus Binary v1/v2 telemetry and received using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) or [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) will appear on the map automatically, if SondeHub-Amateur uploading is enabled.
 
