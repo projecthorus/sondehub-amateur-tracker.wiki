@@ -18,6 +18,12 @@ Currently support for RTTY telemetry in SondeHub-Amateur is extremely limited, a
 
 Limited support for receiving and uploading RTTY is available through the use of [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)), which will decode some RTTY transmissions. 
 
+## LoRa (UKHAS-format Telemetry)
+LoRa payloads using UKHAS-format ASCII telemetry (not to be confused with LoRaWAN payloads) are often found in Europe, in particular the UK, with the popular ['FlexTrak'](https://store.uputronics.com/index.php?route=product/product&product_id=118) and ['Pi-in-the-Sky'](https://www.pi-in-the-sky.com/) trackers. 
+These are most often found in the 70cm ISM band, around (~434 MHz) - check the SondeHub-Amateur tracker for the exact frequency in use. 
+
+These can be decoded using a LoRa receiver IC, and Dave Ackerman's HAB Base, PADD, Explora and LoRa gateway software. You can find information about Dave's software [here](http://www.daveakerman.com/?p=2828).
+
 ## Amateur Packet Reporting Service (APRS)
 The modulation type of 'APRS' on amateur.sondehub.org indicates that the telemetry was imported from the APRS Internet Service system. This means that the payload itself may be:
 * Transmitting APRS-format telemetry via radio, on the relevant [local APRS frequency](http://www.aprs.org/maps/APRSVHFworldmapXx.jpg) (usually on the 2m band), received by 'digipeaters' and 'iGates', and uploaded into APRS-IS.
