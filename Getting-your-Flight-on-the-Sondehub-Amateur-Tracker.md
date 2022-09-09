@@ -15,6 +15,12 @@ Some examples of commonly used modulations, and how they can be received and sub
 
 Payloads transmitting Horus Binary v1/v2 telemetry and received using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) or [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) will appear on the map automatically, if SondeHub-Amateur uploading is enabled.
 
+### LoRa (UKHAS-format Telemetry)
+LoRa payloads using UKHAS-format ASCII telemetry (not to be confused with [LoRaWAN](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Receiving-High-Altitude-Balloon-Telemetry#lorawan-ttn-v3--helium) payloads) are often found in Europe, in particular the UK, with the popular ['FlexTrak'](https://store.uputronics.com/index.php?route=product/product&product_id=118) and ['Pi-in-the-Sky'](https://www.pi-in-the-sky.com/) trackers. 
+These are most often found in the 70cm ISM band, around (~434 MHz) - check the SondeHub-Amateur tracker for the exact frequency in use. 
+
+These can be decoded using a LoRa receiver IC, and Dave Akerman's HAB Base, PADD, Explora and LoRa gateway software. You can find information about Dave's software [here](http://www.daveakerman.com/?p=2828).
+
 ### Amateur Packet Reporting System (APRS)
 APRS is commonly used by flights in the United States and some other areas, making use of the coverage of the existing APRS network. Telemetry is received by the network via 'iGates', where it is uploaded into the APRS Internet Service (APRS-IS) network.
 
