@@ -42,6 +42,12 @@ SondeHub-Amateur does not have the same concept of flight documents. Tackling th
 * Given the more recent move towards more reliable telemetry formats such as Horus 4FSK and LoRa, the need to 'auto-configure' a decoder has become less important.
 * Decoding of UKHAS-format telemetry is something we hope to add support for, but this is quite a complex task and may take some time to achieve. Until then, limited support for UKHAS-format telemetry is available for [RTTY](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#rtty-using-ukhas-format-telemetry) and [LoRa](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#lora-ukhas-format-telemetry) payloads, and will allow them to appear on the map, however custom fields will not be displayed.
 
+## What about Chase-Cars?
+Out chasing a balloon and want your location to show up on the map? Just like the HabHub tracker, the SondeHub-Amateur tracker has a chase car feature, allowing you to report your car's position to the map. Just click the Car icon at the top-right of the tracker.
+
+Chase-Car position uploads to SondeHub-Amateur are also supported by:
+* [ChaseMapper](https://github.com/projecthorus/chasemapper), using the `sondehubamateur` [profile setting](https://github.com/projecthorus/chasemapper/blob/master/horusmapper.cfg.example#L49).
+* HAB-Explora and HAB-Padd from Dave Akerman. (Support is in development, and will be added soon)
 
 ## What about SSDV?
 The SSDV imagery server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
