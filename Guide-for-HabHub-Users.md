@@ -36,6 +36,8 @@ In the Habitat database, a 'flight document' was used to:
 
 SondeHub-Amateur does not have the same concept of flight documents. Given the more recent move towards more reliable telemetry formats such as Horus 4FSK and LoRa, the need to 'auto-configure' a decoder has become less important. Exporting telemetry and displaying of statistics is performed in SondeHub-Amateur through the use of a [Grafana-based](https://en.wikipedia.org/wiki/Grafana) interface, allowing selection and display of telemetry by time, and exporting of data in multiple formats. 
 
+Given the increased prevalence of social media, we recommend getting the word out to your local amateur radio and hobbyist community about your launch via social media channels. For 'opportunistic' listeners looking for information on tracking a flight that happens to be in the air near them, the SondeHub-Amateur tracker provides information on modulation formats and transmit frequencies on the web interface, based on information submitted by other listeners.
+
 ## What about SSDV?
 The SSDV server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
 
