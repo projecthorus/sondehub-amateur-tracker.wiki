@@ -55,3 +55,10 @@ Chase-Car position uploads to SondeHub-Amateur are also supported by:
 The SSDV imagery server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
 
 SSDV telemetry can be received and submitted by dl-fldigi for RTTY payloads, Dave's LoRa software for LoRa payloads, and the [Wenet decoding software](https://github.com/projecthorus/wenet/wiki/Wenet-RX-Instructions-(Linux-using-Docker)) for [Wenet payloads](https://github.com/projecthorus/wenet). Horus-GUI does not support SSDV telemetry when receiving RTTY.
+
+## What if I have other questions?
+You can find the SondeHub-Amateur developers on IRC in the [#habhub channel on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/highaltitude).
+
+You can also contact us at: 
+* [Mark Jessop](https://github.com/darksidelemm) - vk5qi@rfhead.net
+* [Michaela Wheeler](https://github.com/TheSkorm) - radiosonde@michaela.lgbt
