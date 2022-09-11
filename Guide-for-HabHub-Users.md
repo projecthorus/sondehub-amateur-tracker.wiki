@@ -44,6 +44,6 @@ SondeHub-Amateur does not have the same concept of flight documents. Tackling th
 
 
 ## What about SSDV?
-The SSDV server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
+The SSDV imagery server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
 
 SSDV telemetry can be received and submitted by dl-fldigi for RTTY payloads, Dave's LoRa software for LoRa payloads, and the [Wenet decoding software](https://github.com/projecthorus/wenet/wiki/Wenet-RX-Instructions-(Linux-using-Docker)) for [Wenet payloads](https://github.com/projecthorus/wenet). Horus-GUI does not support SSDV telemetry when receiving RTTY.
