@@ -4,7 +4,7 @@ HabHub, the Habitat database, and associated utilities have been hosted on a ser
 A huge thanks to Anthony for providing free hosting, and for the folks at Cambridge University SpaceFlight for developing a high-altitude balloon tracking system that has served us well for so many years!
 
 ## What is SondeHub?
-[SondeHub](https://sondehub.org) started out in 2019 as a [database](https://github.com/projecthorus/sondehub-infra/wiki) and [mapping system](https://sondehub.org) for tracking meteorological radiosondes. It's hosted in Amazon Web Services, so it is scalable and reliable (though does cost more to run...). SondeHub is run by a small team lead by Michaela Wheeler and Mark Jessop, and is currently funded through [Patreon Sponsors](https://patreon.com/sondehub) and a grant from [Amateur Radio Digital Communications](https://www.ampr.org/). 
+[SondeHub](https://sondehub.org) started out in 2019 as a [database](https://github.com/projecthorus/sondehub-infra/wiki) and [mapping system](https://sondehub.org) for tracking meteorological radiosondes. It's hosted in Amazon Web Services, so it is scalable and reliable (though does cost more to run...). SondeHub is run by a small team lead by Michaela Wheeler and Mark Jessop, and is currently funded through [Patreon Sponsors](https://patreon.com/sondehub) and a grant from [Amateur Radio Digital Communications](https://www.ampr.org/). SondeHub handles many millions of radiosonde telemetry packets a day, with telemetry contributed by over 700 unique receiver stations.
 
 SondeHub has some similarities and difference to HabHub and Habitat. While the tracker might look the same (indeed, it is a fork of the [HabHub  Mobile Tracker](https://github.com/rossengeorgiev/habitat-mobile-tracker) written by Rossen Georgiev), the database behind it is somewhat different. There is currently no concept of flight or payload documents, at least not in the way that Habitat users might be familiar with. Instead, as long as telemetry is submitted in the [correct format](https://github.com/projecthorus/sondehub-infra/wiki/SondeHub-Telemetry-Format) then it is stored in the database and is displayable.
 
@@ -22,11 +22,21 @@ SondeHub-Amateur is what we hope will become the prime destination for tracking 
 
 What we currently *don't* have:
 * Flight Documents, Payload Documents, and a UKHAS-format telemetry parser. Limited support for UKHAS-format telemetry is available through the [Horus-GUI](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#rtty-using-ukhas-format-telemetry) telemetry decoder for RTTY transmissions, and Dave Akerman's [LoRa Utilities](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#lora-ukhas-format-telemetry) for LoRa transmissions.
-* An 'Hourly' Predictor (supplying predictions for the following week for particular launch sites). We hope to [add this functionality](https://github.com/projecthorus/leaflet_predictor/issues/3) to our predictor. 
+* An 'Hourly' Predictor (supplying predictions for the following week for particular launch sites). We hope to [add this functionality](https://github.com/projecthorus/leaflet_predictor/issues/3) to our predictor soon. 
 
+## So how do I get my flight on the map?
+We have a page detailing what you need to do for the [common modulation types here](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#lora-ukhas-format-telemetry).
+If your decoding software uploads your telemetry in the right format, then it will appear on the tracker automatically, no payload documents or approvals required.
 
+## What about flight documents? What about approvals?
+In the Habitat database, a 'flight document' was used to:
+* Put an entry in a calendar indicating a flight was coming up.
+* Delineate a time period for a flight, allowing export of telemetry and display of statistics within just the flight period
+* Provide modulation details for automatic configuration of dl-fldigi (mainly for RTTY transmissions)
 
-* How to get telemetry on the map
-* Current limitations
-* Flight Documents (or lack thereof)
-* Predictions
+SondeHub-Amateur does not have the same concept of flight documents. Given the more recent move towards more reliable telemetry formats such as Horus 4FSK and LoRa, the need to 'auto-configure' a decoder has become less important. Exporting telemetry and displaying of statistics is performed in SondeHub-Amateur through the use of a [Grafana-based](https://en.wikipedia.org/wiki/Grafana) interface, allowing selection and display of telemetry by time, and exporting of data in multiple formats. 
+
+## What about SSDV?
+The SSDV server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
+
+SSDV telemetry can be received and submitted by dl-fldigi for RTTY payloads, Dave's LoRa software for LoRa payloads, and the [Wenet decoding software](https://github.com/projecthorus/wenet/wiki/Wenet-RX-Instructions-(Linux-using-Docker)) for [Wenet payloads](https://github.com/projecthorus/wenet). Horus-GUI does not support SSDV telemetry when receiving RTTY.
