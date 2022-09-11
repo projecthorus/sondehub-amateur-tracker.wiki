@@ -25,7 +25,7 @@ What we currently *don't* have:
 * An 'Hourly' Predictor (supplying predictions for the following week for particular launch sites). We hope to [add this functionality](https://github.com/projecthorus/leaflet_predictor/issues/3) to our predictor soon. 
 
 ## So how do I get my flight on the map?
-We have a page detailing what you need to do for the [common modulation types here](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#lora-ukhas-format-telemetry).
+We have a page detailing what you need to do for the [common modulation types here](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker).
 If your decoding software uploads your telemetry in the right format, then it will appear on the tracker automatically, no payload documents or approvals required.
 
 ## What about flight documents? What about approvals?
@@ -33,10 +33,15 @@ In the Habitat database, a 'flight document' was used to:
 * Put an entry in a calendar indicating a flight was coming up.
 * Delineate a time period for a flight, allowing export of telemetry and display of statistics within just the flight period
 * Provide modulation details for automatic configuration of dl-fldigi (mainly for RTTY transmissions)
+* Provide details on custom fields for UKHAS-format telemetry.
 
-SondeHub-Amateur does not have the same concept of flight documents. Given the more recent move towards more reliable telemetry formats such as Horus 4FSK and LoRa, the need to 'auto-configure' a decoder has become less important. Exporting telemetry and displaying of statistics is performed in SondeHub-Amateur through the use of a [Grafana-based](https://en.wikipedia.org/wiki/Grafana) interface, allowing selection and display of telemetry by time, and exporting of data in multiple formats. 
+SondeHub-Amateur does not have the same concept of flight documents. Tackling the above points in turn:
 
-Given the increased prevalence of social media, we recommend getting the word out to your local amateur radio and hobbyist community about your launch via social media channels. For 'opportunistic' listeners looking for information on tracking a flight that happens to be in the air near them, the SondeHub-Amateur tracker provides information on modulation formats and transmit frequencies on the web interface, based on information submitted by other listeners.
+* Given the increased prevalence of social media, we recommend getting the word out to your local amateur radio and hobbyist community about your launch via social media channels. For 'opportunistic' listeners looking for information on tracking a flight that happens to be in the air near them, the SondeHub-Amateur tracker provides information on modulation formats and transmit frequencies on the web interface, based on information submitted by other listeners.
+* Exporting telemetry and displaying of statistics is performed in SondeHub-Amateur through the use of a [Grafana-based interface](https://grafana.v2.sondehub.org/d/VeLSoQqnz/flights?orgId=1), allowing selection and display of telemetry by time, and exporting of telemetry in multiple formats.
+* Given the more recent move towards more reliable telemetry formats such as Horus 4FSK and LoRa, the need to 'auto-configure' a decoder has become less important.
+* Decoding of UKHAS-format telemetry is something we hope to add support for, but this is quite a complex task and may take some time to achieve. Until then, limited support for UKHAS-format telemetry is available for [RTTY](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#rtty-using-ukhas-format-telemetry) and [LoRa](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#lora-ukhas-format-telemetry) payloads, and will allow them to appear on the map, however custom fields will not be displayed.
+
 
 ## What about SSDV?
 The SSDV server will continue to be available at https://ssdv.habhub.org/, but hosted separately and run by Phil Heron. 
