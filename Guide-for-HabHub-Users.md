@@ -17,7 +17,7 @@ SondeHub-Amateur is what we hope will become the prime destination for tracking 
 * Have a fully functional [tracker website](https://amateur.sondehub.org/), using Leaflet instead of Google Maps (no more 'for development used only' messages!)
 * Automatically import balloon telemetry from the [APRS-IS network](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#amateur-packet-reporting-system-aprs)
 * Accept submitted data which meets our [telemetry format](https://github.com/projecthorus/sondehub-infra/wiki/%5BDRAFT%5D-Amateur-Balloon-Telemetry-Format) via an [open API](https://github.com/projecthorus/sondehub-infra/wiki/API-(Beta)#amateurtelemetry)
-* Automatically run and display predictions for active flights using our instance of the [Tawhiri predictor].(https://github.com/projecthorus/tawhiri/)
+* Automatically run and display predictions for active flights using our instance of the [Tawhiri predictor].(https://github.com/projecthorus/tawhiri/). The API URL for this is: https://api.v2.sondehub.org/tawhiri
 * Have flight dashboards which allow for selecting, displaying and exporting telemetry.
 * Have a version of the [HabHub predictor](https://predict.sondehub.org/), also using the Leaflet mapping system.
 * Have a copy of the [Burst Calculator](https://sondehub.org/calc/) available.
