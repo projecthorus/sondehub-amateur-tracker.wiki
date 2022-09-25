@@ -57,6 +57,17 @@ The SSDV imagery server will continue to be available at https://ssdv.habhub.org
 
 SSDV telemetry can be received and submitted by dl-fldigi for RTTY payloads, Dave's LoRa software for LoRa payloads, and the [Wenet decoding software](https://github.com/projecthorus/wenet/wiki/Wenet-RX-Instructions-(Linux-using-Docker)) for [Wenet payloads](https://github.com/projecthorus/wenet). Horus-GUI does not support SSDV telemetry when receiving RTTY.
 
+## For Commercial Users
+We accept that there are many commercial users of the existing HabHub services, in particular the predictor, and in some cases the tracker as well. HabHub has provided a unique capability for high-altitude balloon launch operators, and we plan to continue to make this capability available to commercial operators into the future.
+However - we would ask that commercial users of the site contribute financially to the continued operation of SondeHub, ideally through a membership on our [Patreon](https://patreon.com/sondehub), to enable this service to remain available to the hobbyist community that supports, uses, and maintains it.
+
+As a starting point, consider:
+* AUD$1/month - If just using the [predictor](https://predict.sondehub.org) for predictions in the lead-up to a launch.
+* AUD$3/month - If using the [tracker](https://amateur.sondehub.org) to track an occasional launch.
+* AUD$10/month - If you wish to make automated use of our Tawhiri predictor API, or you regularly make use of the tracker to track your own launches.
+
+Please [contact us](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Guide-for-HabHub-Users#what-if-i-have-other-questions) if you have any questions.
+
 ## For Software Developers
 If you maintain software that currently uploads data to Habitat / HabHub, please consider adding support for uploads to SondeHub-Amateur! 
 
