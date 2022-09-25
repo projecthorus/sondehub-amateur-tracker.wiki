@@ -59,6 +59,7 @@ SSDV telemetry can be received and submitted by dl-fldigi for RTTY payloads, Dav
 
 ## For Commercial Users
 We accept that there are many commercial users of the existing HabHub services, in particular the predictor, and in some cases the tracker as well. HabHub has provided a unique capability for high-altitude balloon launch operators, and we plan to continue to make this capability available to commercial operators into the future.
+
 However - we would ask that commercial users of the site contribute financially to the continued operation of SondeHub, ideally through a membership on our [Patreon](https://patreon.com/sondehub), to enable this service to remain available to the hobbyist community that supports, uses, and maintains it.
 
 As a starting point, consider:
