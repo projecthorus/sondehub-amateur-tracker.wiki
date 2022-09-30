@@ -1,7 +1,7 @@
-Last Updated: 2022-09-25 (Added commercial use section)
+Last Updated: 2022-10-01 (Updated shutdown date)
 
 ## What's happening to HabHub / Habitat?
-HabHub, the Habitat database, and associated utilities have been hosted on a server donated by [Nevis](https://www.nevis.co.uk/) (Anthony Stirk) since 2011. However, due to ongoing issues with server maintenance and rising power prices, continued hosting has become untenable. In early October, the server hosting HabHub/Habitat will be shut down. In addition to this, the software behind the Habitat servers has become extremely difficult to maintain, and a very large amount of work would be required to port it to a more modern operating system.
+HabHub, the Habitat database, and associated utilities have been hosted on a server donated by [Nevis](https://www.nevis.co.uk/) (Anthony Stirk) since 2011. However, due to ongoing issues with server maintenance and rising power prices, continued hosting has become untenable. In late 2022, the server hosting HabHub/Habitat will be shut down. In addition to this, the software behind the Habitat servers has become extremely difficult to maintain, and a very large amount of work would be required to port it to a more modern operating system.
 
 A huge thanks to Anthony for providing free hosting, and for the folks at Cambridge University SpaceFlight for developing a high-altitude balloon tracking system that has served us well for so many years!
 
