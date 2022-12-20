@@ -74,7 +74,7 @@ If you maintain software that currently uploads data to Habitat / HabHub, please
 We're also looking for developers to help us add functionality to SondeHub-Amateur, to bring it up to feature parity (and beyond!) with Habitat. Contact us using the information below for more details.
 
 ## What if I have other questions?
-You can find the SondeHub-Amateur developers on IRC in the [#habhub channel on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/highaltitude).
+You can find the SondeHub-Amateur developers on IRC in the [#habhub channel on libera.chat](https://kiwiirc.com/nextclient/irc.libera.chat/habhub).
 
 You can also contact us at: 
 * [Mark Jessop](https://github.com/darksidelemm) - vk5qi@rfhead.net
