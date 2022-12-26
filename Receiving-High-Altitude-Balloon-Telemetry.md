@@ -1,5 +1,3 @@
-**The Sondehub-Amateur tracker is still under early development, so this documentation is still a work-in-progress!**
-
 SondeHub-Amateur can display telemetry from a variety of different high-altitude balloon payloads. In most cases, you can determine what kind of telemetry the payload in question is using by looking at the 'Modulation' field, shown in the payload detail area. In some cases the frequency of the signal (as estimated by the receiver) is shown.
 
 Information on how to receive some of the more common modulation types is provided below.
