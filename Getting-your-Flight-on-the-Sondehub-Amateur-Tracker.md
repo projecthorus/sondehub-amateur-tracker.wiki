@@ -1,5 +1,3 @@
-**The SondeHub-Amateur tracker is still under early development, so this documentation is still a work-in-progress!**
-
 So, you're planning to launch a high-altitude balloon, and want it to show up on amateur.sondehub.org? This page provides information on how commonly used telemetry/modulation systems can be submitted to the SondeHub-Amateur database for display on the map, and how you can provide details on your flight to improve the accuracy of the automatically generate flight-path predictions.
 
 ### A note on Callsigns
