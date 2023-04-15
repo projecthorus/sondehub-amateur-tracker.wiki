@@ -37,4 +37,4 @@ Currently WSPR flights are ingested into the SondeHub-Amateur database via APRS-
 
 
 ## LoRaWAN (TTN v3 / Helium)
-Telemetry from flights using LoRaWAN can only be extracted from the various LoRaWAN networks (e.g. TheThingsNetwork) by the payload owner, using software like [ttnhabbridge](https://github.com/bertrik/ttnhabbridge).
+Telemetry from flights using LoRaWAN can only be extracted from the various LoRaWAN networks (e.g. TheThingsNetwork) by the payload owner, using software like [ttn-sondehub-bridge](https://github.com/bertrik/ttn-sondehub-bridge).
