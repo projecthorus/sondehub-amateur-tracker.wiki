@@ -16,6 +16,8 @@ Currently support for RTTY telemetry in SondeHub-Amateur is extremely limited, a
 
 Limited support for receiving and uploading RTTY is available through the use of [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)), which will decode some RTTY transmissions. 
 
+Dave Akerman's [HAB Base](http://www.daveakerman.com/?p=2994) software can also interface with fldigi to receive RTTY telemetry and upload it to SondeHub-Amateur.
+
 ## LoRa (UKHAS-format Telemetry)
 LoRa payloads using UKHAS-format ASCII telemetry (not to be confused with [LoRaWAN](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Receiving-High-Altitude-Balloon-Telemetry#lorawan-ttn-v3--helium) payloads) are often found in Europe, in particular the UK, with the popular ['FlexTrak'](https://store.uputronics.com/index.php?route=product/product&product_id=118) and ['Pi-in-the-Sky'](https://www.pi-in-the-sky.com/) trackers. 
 These are most often found in the 70cm ISM band, around (~434 MHz) - check the SondeHub-Amateur tracker for the exact frequency in use. 
