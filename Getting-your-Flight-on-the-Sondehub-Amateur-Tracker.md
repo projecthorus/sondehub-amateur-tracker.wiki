@@ -44,8 +44,9 @@ $$CALLSIGN,frame_counter,HH:MM:SS,latitude,longitude,altitude,other,fields,here*
 ```
 All fields after altitude will be ignored.
 
-### LoRaWAN (via TTN v3, Helium, etc)
-Support for telemetry received via LoRaWAN networks may be supported via [ttn-sondehub-bridgebridge](https://github.com/bertrik/ttn-sondehub-bridge) in the future.
+### LoRaWAN (via TTN v3, Helium)
+Helium and TheThingsNetworks payloads can be tracked using our Helium/TTN Gateway. Check out [this page](https://github.com/projecthorus/sondehub-infra/wiki/Helium-&-TTN-(LoRaWAN)-Gateway) for more information on how to integrate SondeHub with your tracker!
+
 
 ## Flight Predictions
 While a payload is in flight, SondeHub-Amateur will run a flight path prediction using the [Tawhiri prediction engine](https://github.com/projecthorus/tawhiri) at approximately 60-second intervals. To run a prediction, Tawhiri needs the following information:
