@@ -31,9 +31,11 @@ Currently there is no support for extracting telemetry from telemetry-format mes
 ### WSPR
 Many long-duration 'floater' flights make use of the Weak Signal Propagation Reporting (WSPR) modulation, and the related ['WSPRnet'](https://www.wsprnet.org/) - a community of WSPR receiving stations around the globe. WSPR signals are generally found on the 20m and 30m amateur radio bands, and use a very low symbol rate, and very low transmit power. 
 
-There appears to be a few different ways of obtaining telemetry from WSPR payloads, by inserting telemetry into fields in the WSPR packet normally used for things like callsign, transmit power, and position. Operators of WSPR flights usually run software to extract data from the WSPRnet database, re-format it, and upload it into APRS-IS, where it will be imported automatically into SondeHub-Amateur (see above).
+There appears to be a few different ways of obtaining telemetry from WSPR payloads, by inserting telemetry into fields in the WSPR packet normally used for things like callsign, transmit power, and position. Operators of WSPR flights usually run software to extract data from the WSPRnet database, re-format it, and upload it either directly into SondeHub-Amateur (preferred!) or via APRS-IS (e.g. from [LU7AA](https://lu7aa.org.ar/wsprx.asp)), where it will be imported automatically into SondeHub-Amateur (see above).
 
-We invite developers of WSPR payloads to upload data directly into the SondeHub-Amateur database, bypassing the APRS-IS step!
+Some tools exist to help with extracting data from WSPRnet, for example [https://uploader.sp0lnd.pl/](https://uploader.sp0lnd.pl/) which supports many common WSPR telemetry formats.
+
+If you know of other software that does this, please let us know!
 
 ### RTTY (using UKHAS-format Telemetry)
 Currently SondeHub-Amateur does not support parsing of arbitrary [UKHAS-format](https://ukhas.org.uk/communication:protocol) telemetry. This may be added in the future.
