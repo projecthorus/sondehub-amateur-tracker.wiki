@@ -36,7 +36,7 @@ You can assist with receiving regular 2m APRS launches by setting up an APRS iGa
 
 ## WSPR
 Pico-balloon flights using WSPR for telemetry can be received by most WSPR decoding software (e.g. WSJT-X, various other WSPR skimmers). 
-Telemetry is scraped from the WSPRNet database via various means and ends up in the SondeHub-Amateur database.
+Telemetry is scraped from the WSPRNet database via various means and ends up in the SondeHub-Amateur database. Some more details are available [here](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#wspr).
 
 ## LoRaWAN (TTN v3 / Helium)
 Telemetry from flights using LoRaWAN can only be extracted from the various LoRaWAN networks (e.g. TheThingsNetwork) by the payload owner, using software like [ttn-sondehub-bridge](https://github.com/bertrik/ttn-sondehub-bridge).
