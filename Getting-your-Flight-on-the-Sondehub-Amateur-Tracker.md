@@ -1,17 +1,17 @@
 So, you're planning to launch a high-altitude balloon, and want it to show up on amateur.sondehub.org? This page provides information on how commonly used telemetry/modulation systems can be submitted to the SondeHub-Amateur database for display on the map, and how you can provide details on your flight to improve the accuracy of the automatically generate flight-path predictions.
 
 ### A note on Callsigns
-Telemetry within the SondeHub-Amateur database is distinguished by 'callsign' - a payload identifier that must be unique for each payload flown, including payloads with different modulation types. For example, if you perform a launch with an APRS payload and a Horus Binary payload, they **must use different callsigns** (e.g. 'VK5ARG-4FSK' for Horus Binary and 'VK5ARG-11' for APRS), otherwise undefined behaviour may result!
+Telemetry within the SondeHub-Amateur database is distinguished by 'callsign' - a payload identifier that must be unique for each payload flown, including payloads with different modulation types. For example, if you perform a launch with an APRS payload and a Horus Binary payload, they **must use different callsigns** (e.g. 'VK5ARG' for Horus Binary and 'VK5ARG-11' for APRS), otherwise undefined behaviour may result!
 
 ## Accepted Telemetry / Modulations
 SondeHub-Amateur's database is modulation-agnostic - if the received telemetry can be submitted in the [correct format](https://github.com/projecthorus/sondehub-infra/wiki/%5BDRAFT%5D-Amateur-Balloon-Telemetry-Format), then it will appear on the map. It is important that telemetry uploaded from multiple receivers be consistent.
 
 Some examples of commonly used modulations, and how they can be received and submitted to SondeHub-Amateur are provided below:
 
-### Horus Binary v1/v2
-'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. Most Horus Binary trackers are re-purposed Vaisala RS41 radiosondes, running [RS41ng](https://github.com/mikaelnousiainen/RS41ng) firmware. There are also implementations available for custom payloads, with information available [here](https://github.com/projecthorus/horusdemodlib/wiki#how-do-i-transmit-it).
+### Horus Binary v1/v2/v3
+'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. Most Horus Binary trackers are re-purposed Vaisala RS41 radiosondes, running [RS41ng](https://github.com/mikaelnousiainen/RS41ng) or [RS41-NFW](https://github.com/Nevvman18/rs41-nfw) firmware. There are also implementations available for other radiosondes and custom hardware, with information available [here](https://github.com/projecthorus/horusdemodlib/wiki#how-do-i-transmit-it).
 
-Payloads transmitting Horus Binary v1/v2 telemetry and received using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) or [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) will appear on the map automatically, if SondeHub-Amateur uploading is enabled.
+Payloads transmitting Horus Binary v1/v2/v3 telemetry and received using [Horus-GUI](https://github.com/projecthorus/horusdemodlib/wiki/1.1-Horus-GUI-Reception-Guide-(Windows-Linux-OSX)) or [horusdemodlib](https://github.com/projecthorus/horusdemodlib/wiki) will appear on the map automatically, if SondeHub-Amateur uploading is enabled.
 
 ### LoRa (UKHAS-format Telemetry)
 LoRa payloads using UKHAS-format ASCII telemetry (not to be confused with [LoRaWAN](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Receiving-High-Altitude-Balloon-Telemetry#lorawan-ttn-v3--helium) payloads) are often found in Europe, in particular the UK, with the popular ['FlexTrak'](https://store.uputronics.com/index.php?route=product/product&product_id=118) and ['Pi-in-the-Sky'](https://www.pi-in-the-sky.com/) trackers. 
