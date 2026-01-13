@@ -2,7 +2,7 @@ SondeHub-Amateur can display telemetry from a variety of different high-altitude
 
 Information on how to receive some of the more common modulation types is provided below.
 
-## Horus Binary (v1/v2)
+## Horus Binary (v1/v2/v3)
 'Horus Binary' is a modulation format developed by Project Horus as an open-source and highly-robust alternative to RTTY and LoRa. In most cases, Horus Binary payloads transmit on the 70cm amateur radio band, or the 434 MHz ISM band. 
 
 The signal can be received using either a Single-Sideband (SSB) capable receiver, or a Software-Defined Radio (RTLSDR, Airspy, etc...). As the telemetry is very robust, only a fairly modest antenna setup is required, and the telemetry can often be received using as little as a 1/4-wave antenna.
@@ -39,4 +39,4 @@ Pico-balloon flights using WSPR for telemetry can be received by most WSPR decod
 Telemetry is scraped from the WSPRNet database via various means and ends up in the SondeHub-Amateur database. Some more details are available [here](https://github.com/projecthorus/sondehub-amateur-tracker/wiki/Getting-your-Flight-on-the-Sondehub-Amateur-Tracker#wspr).
 
 ## LoRaWAN (TTN v3 / Helium)
-Telemetry from flights using LoRaWAN can only be extracted from the various LoRaWAN networks (e.g. TheThingsNetwork) by the payload owner, using software like [ttn-sondehub-bridge](https://github.com/bertrik/ttn-sondehub-bridge).
+Telemetry from flights using LoRaWAN can only be uploaded from the various LoRaWAN networks (e.g. TheThingsNetwork) by the payload owner. See [our page](https://github.com/projecthorus/sondehub-infra/wiki/Helium-&-TTN-(LoRaWAN)-Gateway) on our gateway for information on this.
